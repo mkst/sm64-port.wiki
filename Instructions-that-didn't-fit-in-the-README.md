@@ -26,7 +26,7 @@ make
 
 ```sh
 ./cxitool ../sm64-port/build/us_3ds/sm64.us.f3dex2e.3dsx sm64.cxi
-``
+```
 
 **Download/extract makerom:**
 
