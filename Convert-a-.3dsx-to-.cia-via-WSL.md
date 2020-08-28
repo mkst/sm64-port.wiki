@@ -1,7 +1,13 @@
-# Intro / Assumptions 
-The following assumes that you have successfully compiled `sm64.us.f3dex2e.3dsx` via WSL. 
+# Introduction
 
-It is a 2-step process; 1) create a `cxi` from the `3dsx` then 2) create a `cia` from the `cxi`.
+The following assumes:
+ - You have successfully compiled `sm64.us.f3dex2e.3dsx` via [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+ - You are running Ubuntu 18.04 or higher
+
+It is a 2-step process
+
+ 1. Create a `cxi` from the `3dsx`
+ 2. Create a `cia` from the `cxi`.
 
 # Build Instructions
 
