@@ -1,5 +1,3 @@
-# Convert a .3dsx to .cia via MSYS2
-
 **Download 3dstools repo and checkout cxi-stuff branch**
 
 ```sh
