@@ -1,3 +1,15 @@
+# Introduction
+
+The following assumes:
+ - You have successfully compiled `sm64.us.f3dex2e.3dsx` via MSYS2
+
+It is a 2-step process
+
+ 1. Create a `cxi` from the `3dsx`
+ 2. Create a `cia` from the `cxi`.
+
+# Build Instructions
+
 **Download 3dstools repo and checkout cxi-stuff branch**
 
 ```sh
