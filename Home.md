@@ -1,9 +1,10 @@
 # Patches
 
-Two patches come with the port:
+Three patches come with the port:
 
 - 60 FPS patch
 - Show FPS patch
+- Puppycam
 
 The process is: apply the patch, re-compile the game.
 
